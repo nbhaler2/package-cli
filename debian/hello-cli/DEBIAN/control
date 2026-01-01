@@ -1,0 +1,13 @@
+Package: hello-cli
+Version: 0.1.0-1
+Architecture: all
+Maintainer: Namita Bhalerao <nbhaler2@asu.edu>
+Installed-Size: 12
+Section: utils
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://github.com/namitabhalerao/hello-cli
+Description: Simple command-line tool that prints a greeting
+ hello-cli is a minimal command-line application used to demonstrate
+ Debian packaging basics. It installs a small executable that prints
+ a friendly greeting to standard output.

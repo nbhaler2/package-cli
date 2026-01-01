@@ -1,0 +1,18 @@
+Source: hello-cli
+Section: utils
+Priority: optional
+Maintainer: Namita Bhalerao <nbhaler2@asu.edu>
+Rules-Requires-Root: no
+Build-Depends:
+ debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://github.com/namitabhalerao/hello-cli
+
+Package: hello-cli
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends}
+Description: Simple command-line tool that prints a greeting
+ hello-cli is a minimal command-line application used to demonstrate
+ Debian packaging basics. It installs a small executable that prints
+ a friendly greeting to standard output.

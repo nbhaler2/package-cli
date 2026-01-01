@@ -1,0 +1,47 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+VERSION="0.1.0"
+
+usage() {
+  cat <<USAGE
+hello-cli - a tiny example CLI
+
+Usage:
+  hello-cli [command]
+
+Commands:
+  hello        Prints a hello message
+  greet NAME   Greets the given name
+  version      Prints version
+  help         Shows this help
+USAGE
+}
+
+cmd="${1:-help}"
+
+case "$cmd" in
+  hello)
+    echo "Hello from hello-cli!"
+    ;;
+  greet)
+    name="${2:-}"
+    if [[ -z "$name" ]]; then
+      echo "Error: NAME is required" >&2
+      echo "Try: hello-cli greet Namita" >&2
+      exit 1
+    fi
+    echo "Hello, $name 👋"
+    ;;
+  version)
+    echo "$VERSION"
+    ;;
+  help|--help|-h)
+    usage
+    ;;
+  *)
+    echo "Unknown command: $cmd" >&2
+    usage >&2
+    exit 1
+    ;;
+esac
